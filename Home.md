@@ -1,0 +1,1 @@
+The scene contains a Charmander. Click on the shininess toggle button to change its color.
