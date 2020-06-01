@@ -1,0 +1,1 @@
+Multitype X Shininess combination for Arceus.
